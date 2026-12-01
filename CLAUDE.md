@@ -32,6 +32,15 @@ Migrated from GoDaddy Websites+Marketing in August 2026.
   the "foundation" result), result shown on the page, and a text summary is POSTed silently into the
   CONTACT Google Form (name, email, summary in the message field) with the same spam guards. If Patrick
   wants the answers in columns instead, create a dedicated Google Form and swap the entry ids there.
+- `independent-contractors.html` (/independent-contractors) — "a financial partner for independent
+  contractors": people whose business is projects and side work but who are not set up or skilled at
+  setting rates or collecting payment when due. We set rates and terms, send the invoices and follow up
+  until paid. Patrick's working name was "third-party procurement"; he rejected a "Billing & Collections"
+  framing (Dec 2026), so write it as a partner on the contractor's side, not as a collections service.
+  Payments go straight to the contractor and Jajeh never holds funds; keep that line on the page.
+  No pricing on the site (discussed on a call). Built on the industry-page template (hero > intro >
+  6 cards > metrics > three-step pillars > CTA band, no "Other industries" strip) and linked from the
+  fourth card in the homepage services grid (`.card-grid.quad`, a 2x2 layout so four cards do not wrap 3 + 1).
 - `links.html` (/links), `privacy-policy.html` (/privacy-policy)
 - `private/` and `.claude/launch.json` are gitignored: local-only working files (the methodology
   canvas source, the local preview config). Nothing in `private/` is ever published.
