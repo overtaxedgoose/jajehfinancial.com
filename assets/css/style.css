@@ -107,6 +107,9 @@ a { color: var(--teal-deep); }
 .btn.ghost { background: transparent; border: 2px solid var(--teal); color: var(--teal); }
 .btn.ghost:hover { background: var(--teal); color: #fff; }
 .hero-actions { display: flex; gap: .8rem; justify-content: center; flex-wrap: wrap; }
+.hero-ask { color: #b9c2bd; font-size: 1.05rem; max-width: 34em; margin: 2rem auto 0; }
+.hero-ask a { color: var(--teal); font-weight: 700; text-decoration: none; white-space: nowrap; }
+.hero-ask a:hover { text-decoration: underline; }
 
 /* Sections */
 section { padding: 4rem 0; }
