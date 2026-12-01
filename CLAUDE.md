@@ -32,7 +32,8 @@ Migrated from GoDaddy Websites+Marketing in August 2026.
   the "foundation" result), result shown on the page, and a text summary is POSTed silently into the
   CONTACT Google Form (name, email, summary in the message field) with the same spam guards. If Patrick
   wants the answers in columns instead, create a dedicated Google Form and swap the entry ids there.
-- `independent-contractors.html` (/independent-contractors) — "a financial partner for independent
+- `independent-contractors.html` (/independent-contractors) — public name "Freelancers & Independent
+  Contractors" (the slug stays /independent-contractors), "a financial partner for independent
   contractors": people whose business is projects and side work but who are not set up or skilled at
   setting rates or collecting payment when due. We set rates and terms, send the invoices and follow up
   until paid. Patrick's working name was "third-party procurement"; he rejected a "Billing & Collections"
