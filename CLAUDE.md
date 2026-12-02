@@ -61,6 +61,9 @@ Migrated from GoDaddy Websites+Marketing in August 2026.
   "Sea bands"): a faint drifting teal pool (`::before`) and a rolling waterline of two wave tiles along
   the bottom edge (`::after`). Their `::before/::after` are taken; both animations stop under
   prefers-reduced-motion.
+- Cache-busting: every page links the stylesheet as `/assets/css/style.css?v=YYYYMMDD`. When style.css
+  changes, bump that date in all HTML files (find and replace `style.css?v=`) in the same commit, or
+  returning visitors keep the old CSS until their cache expires. A new page copies the current value.
 - `assets/css/style.css` — type is Lato throughout since Oct 2026 (headings Lato 700, body Lato 400;
   `--head` and `--sans` both resolve to Lato with Helvetica Neue fallback); palette: charcoal + mint teal
   from the sail logo. Brand guide: the logo itself is Flama Condensed (Bold or Light), complementary fonts
